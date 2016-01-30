@@ -3,6 +3,6 @@ mongodbの実行ファイルのあるディレクトリに(例:c:\Program Files\
 
 ##コマンド集
 ###db操作
-> DB: DB名
+`DB`: DB名
 - dbの作成 `>use`
 - dbの削除 `>db.
