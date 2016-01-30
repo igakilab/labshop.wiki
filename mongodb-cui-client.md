@@ -9,10 +9,13 @@ mongodbの実行ファイルのあるディレクトリに(例:c:\Program Files\
 ##コマンド集
 ###db操作
 `DB`: DB名
-- dbの一覧   `>show dbs`
-- dbの変更(作成)   `>use DB`  
+- dbの一覧
+  `>show dbs`
+- dbの変更(作成)
+  `>use DB`  
   dbを選択した状態でコレクションを作成すると、dbが自動的に作成される
-- dbの削除  `>DB.dropDatabase();`
+- dbの削除
+  `>DB.dropDatabase();`
 
 ###コレクション操作
 `COL`: コレクション名
