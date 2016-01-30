@@ -27,13 +27,13 @@ dbを選択した状態でコレクションを作成すると、dbが自動的�
 `COL`: コレクション名
 ####コレクション一覧 
 ```
->show collections
+> show collections
 ```
 ####コレクション作成 
 ```
->db.createCollection('COL');
+> db.createCollection('COL');
 ```
 ####コレクション削除
 ```
->db.COL.drop();
+> db.COL.drop();
 ```
