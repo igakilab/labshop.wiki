@@ -3,4 +3,6 @@ mongodbの実行ファイルのあるディレクトリに(例:c:\Program Files\
 
 ##コマンド集
 ###dbの変更
-```>use <DB名>```
+```
+>use <DB名>
+```
