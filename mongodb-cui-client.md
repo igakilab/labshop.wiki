@@ -1,8 +1,15 @@
 ##クライアントの起動
-mongodbの実行ファイルのあるディレクトリに(例:c:\Program Files\mongodb\...\bin)にある、mongo.exeを起動する
+mongodbの実行ファイルのあるディレクトリに(例:c:\Program Files\mongodb\...\bin)にある、mongo.exeを起動する  
+```
+...> mongo <DB名>
+```
+`<DB名>`を選択した状態でクライアントを起動する
+指定なしで起動した場合、`test`を選択して起動する
 
 ##コマンド集
 ###db操作
 `DB`: DB名
-- dbの作成 `>use`
-- dbの削除 `>db.
+- dbの一覧 `>show dbs`
+- dbの変更 `>use DB`  
+  dbを選択した状態でコレクションを作成すると、dbが自動的に作成される
+- dbの削除 `>DB.dropDatabase();`
